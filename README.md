@@ -3,7 +3,7 @@
 My study notes on Linux for laptops and desktops, with the scripts and build
 environments I wrote while learning.
 
-**Read it as a website: <https://chinyakao.github.io/client-linux-notes/>**
+**Read it as a website: <https://chinyakao.github.io/linux-notes/>**
 
 ## Layout
 
