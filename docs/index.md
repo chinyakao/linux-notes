@@ -3,7 +3,7 @@ title: Home
 nav_exclude: true
 ---
 
-# Client Linux Notes
+# Linux Notes
 
 My study notes on Linux for laptops and desktops.
 

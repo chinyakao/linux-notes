@@ -5,7 +5,7 @@ has_children: true
 lang: en
 ---
 
-# Client Linux Notes
+# Linux Notes
 
 My study notes on Linux for laptops and desktops:
 building and testing kernels, and debugging driver, power, thermal, and
